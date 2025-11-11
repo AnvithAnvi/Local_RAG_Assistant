@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+chromadb==0.5.5
+ollama
+pypdf2
+python-multipart
+python-dotenv
+requests
+streamlit

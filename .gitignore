@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+.venv/
+venv/
+rag_env/
+
+# Editors / OS
+.vscode/
+.idea/
+
+# Local data & caches
+data/chroma/
+data/uploads/
+*.log
+.cache/
+.ollama/
+
+# Streamlit
+.streamlit/
+
+# Env/config
+.env
